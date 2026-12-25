@@ -1,20 +1,10 @@
-# Estudio de animación: Él y Ella — Android
+# Él y Ella - Estudio de Animación
 
-Este repositorio contiene el HTML original del estudio dentro de `www/index.html` y la configuración para compilar un APK de prueba con Capacitor y GitHub Actions.
+Aplicación web empaquetada para Android con Capacitor y compilada mediante GitHub Actions.
 
-## Generar el APK
+## Compilación
+Cada push a `main` inicia la compilación. También se puede iniciar manualmente desde la pestaña Actions con **Generar APK Android**.
 
-1. Crea un repositorio en GitHub.
-2. Sube **todo el contenido** de este ZIP a la raíz del repositorio (incluida la carpeta oculta `.github`).
-3. Abre la pestaña **Actions**.
-4. Selecciona **Generar APK Android** y pulsa **Run workflow**. También se compila al subir cambios a `main`.
-5. Cuando termine correctamente, abre la ejecución y descarga el artefacto `Estudio-El-y-Ella-APK`.
-6. Dentro encontrarás `app-debug.apk`, que puedes descargar e instalar en tu Android.
+Al terminar correctamente, descarga el artefacto **Estudio-El-y-Ella-APK** desde la página de la ejecución.
 
-## Notas
-
-- El APK generado es de depuración para pruebas, no una versión firmada para Google Play.
-- El identificador Android es `com.estudioanimacion.elyella`.
-- Se conserva el HTML original. No se ha reescrito la lógica del editor.
-- La compatibilidad de grabación, selección de archivos y exportación de video debe probarse en el teléfono real: depende de las funciones que soporte Android System WebView y de los permisos del dispositivo.
-- Si el flujo de compilación falla, abre el registro de GitHub Actions y comparte el error para corregirlo.
+El resultado es un APK debug para pruebas. La publicación en Google Play requiere una versión release firmada.
